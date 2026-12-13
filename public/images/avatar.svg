@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2436"/>
+      <stop offset="100%" stop-color="#0d1421"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3dd6f0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="185" r="95" fill="url(#glow)"/>
+  <circle cx="200" cy="175" r="72" fill="#33415c"/>
+  <path d="M200 265c78 0 130 52 130 118v117H70V383c0-66 52-118 130-118z" fill="#33415c"/>
+  <text x="200" y="196" font-family="system-ui, sans-serif" font-size="54" font-weight="700" fill="#e6edf7" text-anchor="middle">F</text>
+  <text x="200" y="470" font-family="system-ui, sans-serif" font-size="20" fill="#8ea2bd" text-anchor="middle">Ganti dengan foto profil Anda</text>
+</svg>

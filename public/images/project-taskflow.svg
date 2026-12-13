@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="p3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d2622"/>
+      <stop offset="100%" stop-color="#123330"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#p3)"/>
+  <rect x="60" y="60" width="680" height="330" rx="18" fill="#0c201d" stroke="#1f4741"/>
+  <rect x="90" y="90" width="620" height="50" rx="10" fill="#15302b"/>
+  <rect x="90" y="160" width="190" height="200" rx="12" fill="#15302b"/>
+  <rect x="300" y="160" width="190" height="200" rx="12" fill="#15302b"/>
+  <rect x="510" y="160" width="200" height="200" rx="12" fill="#15302b"/>
+  <text x="400" y="220" font-family="system-ui, sans-serif" font-size="22" fill="#8fc0b6" text-anchor="middle">Dashboard Task</text>
+</svg>
