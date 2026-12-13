@@ -1,31 +1,41 @@
-import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { render, screen, within } from "@testing-library/react";
+import { beforeEach, describe, expect, it } from "vitest";
 
 import { Experience } from "@/components/sections/experience";
 import { experiences } from "@/data/portfolio";
 
 describe("Experience", () => {
-  it("shows the section heading", () => {
+  beforeEach(() => {
     render(<Experience />);
+  });
+
+  it("shows the section heading", () => {
     expect(
       screen.getByRole("heading", { name: "Career Journey" }),
     ).toBeInTheDocument();
   });
 
-  it("renders every experience entry", () => {
-    render(<Experience />);
-
+  it("groups every role under its own company", () => {
     experiences.forEach((experience) => {
-      expect(
-        screen.getByRole("heading", { name: experience.role }),
-      ).toBeInTheDocument();
-      expect(screen.getByText(experience.company)).toBeInTheDocument();
-      expect(screen.getByText(experience.period)).toBeInTheDocument();
+      const card = screen
+        .getByRole("heading", { name: experience.company })
+        .closest<HTMLElement>("[data-slot='card']");
+
+      expect(card).not.toBeNull();
+
+      const scope = within(card!);
+      expect(scope.getAllByRole("heading", { level: 4 })).toHaveLength(
+        experience.roles.length,
+      );
+
+      experience.roles.forEach((role) => {
+        expect(scope.getByRole("heading", { name: role.role })).toBeInTheDocument();
+        expect(scope.getByText(role.period)).toBeInTheDocument();
+      });
     });
   });
 
   it("renders a section with the id experience", () => {
-    const { container } = render(<Experience />);
-    expect(container.querySelector("#experience")).toBeInTheDocument();
+    expect(document.querySelector("#experience")).toBeInTheDocument();
   });
 });

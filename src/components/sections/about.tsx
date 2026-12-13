@@ -1,6 +1,7 @@
 import { Briefcase, GraduationCap, MapPin } from "lucide-react";
 
 import { Reveal } from "@/components/sections/reveal";
+import { SectionHeading } from "@/components/sections/section-heading";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { profile } from "@/data/portfolio";
@@ -9,14 +10,7 @@ export function About() {
   return (
     <section id="about" className="scroll-mt-24 py-16 sm:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <div className="max-w-2xl">
-          <p className="text-sm font-medium uppercase tracking-widest text-primary">
-            About Me
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            A little story about me
-          </h2>
-        </div>
+        <SectionHeading eyebrow="About Me" title="A little story about me" />
 
         <Reveal className="mt-10 grid gap-6 lg:grid-cols-3">
           <Card className="lg:col-span-2">

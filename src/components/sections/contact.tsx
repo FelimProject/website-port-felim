@@ -4,6 +4,7 @@ import * as React from "react";
 import { AlertCircle, Briefcase, CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
 
 import { Reveal } from "@/components/sections/reveal";
+import { SectionHeading } from "@/components/sections/section-heading";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -86,18 +87,11 @@ export function Contact() {
   return (
     <section id="contact" className="scroll-mt-24 py-16 sm:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <div className="max-w-2xl">
-          <p className="text-sm font-medium uppercase tracking-widest text-primary">
-            Contact
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            Let&apos;s Connect
-          </h2>
-          <p className="mt-3 text-muted-foreground">
-            Have a project or an idea you would like to talk about? Send me a
-            message.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow="Contact"
+          title="Let's Connect"
+          description="Have a project or an idea you would like to talk about? Send me a message."
+        />
 
         <Reveal className="mt-10 grid gap-6 lg:grid-cols-5">
           <Card className="lg:col-span-2">

@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Code2, ExternalLink } from "lucide-react";
 
 import { Reveal } from "@/components/sections/reveal";
+import { SectionHeading } from "@/components/sections/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -30,18 +31,11 @@ export function Projects() {
     <section id="projects" className="scroll-mt-24 py-16 sm:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
-          <div className="max-w-2xl">
-            <p className="text-sm font-medium uppercase tracking-widest text-primary">
-              Projects
-            </p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-              Featured Projects
-            </h2>
-            <p className="mt-3 text-muted-foreground">
-              Some of the projects I have worked on, from landing pages to
-              full-blown web apps.
-            </p>
-          </div>
+          <SectionHeading
+            eyebrow="Projects"
+            title="Featured Projects"
+            description="Some of the projects I have worked on, from landing pages to full-blown web apps."
+          />
 
           <Tabs value={filter} onValueChange={setFilter}>
             <TabsList>

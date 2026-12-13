@@ -3,6 +3,7 @@
 import * as React from "react";
 
 import { Reveal } from "@/components/sections/reveal";
+import { SectionHeading } from "@/components/sections/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -74,18 +75,11 @@ export function Skills() {
   return (
     <section id="skills" className="scroll-mt-24 py-16 sm:py-24">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
-        <div className="max-w-2xl">
-          <p className="text-sm font-medium uppercase tracking-widest text-primary">
-            Skills
-          </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            Technical Skills
-          </h2>
-          <p className="mt-3 text-muted-foreground">
-            The tools and technologies I use every day to build websites that
-            scale, from frontend frameworks to Java backends and AI tooling.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow="Skills"
+          title="Technical Skills"
+          description="The tools and technologies I use every day to build websites that scale, from frontend frameworks to Java backends and AI tooling."
+        />
 
         <Reveal className="mt-10">
           <Tabs defaultValue="Frontend" className="gap-6">
